@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Atom-Craft - Servidor de Minecraft</title>
+  <title>Atom-Craft (2013 - 2026) - Gracias por todo</title>
 
-  <!-- CSS local (ya lo tenías bien) -->
+  <!-- CSS local -->
   <link rel="stylesheet" href="css/styles.css" />
 
-  <!-- Favicon: servir desde tu propio Pages -->
+  <!-- Favicon -->
   <link rel="icon" type="image/x-icon" href="favicon.ico" />
 
   <!-- Font Awesome desde CDN -->
@@ -16,56 +16,166 @@
 
   <style>
     /* Fondo: usar imagen local (raíz del repo) */
-    body{
-      font-family:Arial,sans-serif;
-      background:url('img/p01KGj0.webp') no-repeat center center fixed;
-      background-size:cover;
-      color:#fff;text-align:center;padding:20px
+    body {
+      font-family: Arial, sans-serif;
+      background: url('img/p01KGj0.webp') no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
     }
-    .logo-container{display:flex;justify-content:center;align-items:center;text-align:center;margin-top:20px;margin-bottom:30px}
-    .logo{width:50%;max-width:500px;min-width:300px}
-    @media (min-width:1024px){.logo{width:40%;max-width:600px}}
-    @media (max-width:600px){.logo{width:80%;max-width:400px}}
-    .rules,.social{background:rgba(0,0,0,.6);padding:15px;margin:10px auto;width:80%;border-radius:10px}
-    .social a{font-size:1rem;color:#fff;text-decoration:none;margin:0 10px}
-    .social a i{font-size:1.3rem;margin-right:5px}
-    .fa-youtube{color:#FF0000}.fa-discord{color:#5865F2}.fa-facebook{color:#1877F2}
-    a{color:#00ff00;text-decoration:none;font-weight:bold}
+    .logo-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      margin-top: 20px;
+      margin-bottom: 25px;
+    }
+    .logo {
+      width: 50%;
+      max-width: 500px;
+      min-width: 280px;
+    }
+    @media (min-width: 1024px) {
+      .logo { width: 40%; max-width: 600px; }
+    }
+    @media (max-width: 600px) {
+      .logo { width: 85%; max-width: 400px; }
+    }
+
+    .farewell-banner {
+      background: rgba(0, 0, 0, 0.72);
+      padding: 15px 20px;
+      margin: 12px auto;
+      width: 80%;
+      max-width: 780px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .farewell-banner h2 {
+      margin: 0 0 6px 0;
+      font-size: 1.25rem;
+      color: #FFD700;
+    }
+    .farewell-banner p {
+      margin: 4px 0;
+      font-size: 0.98rem;
+      color: #e0e0e0;
+    }
+    .close-date {
+      color: #ff6b6b;
+      font-weight: bold;
+    }
+    .copy-ip {
+      color: #00ff00;
+      font-weight: bold;
+      cursor: pointer;
+      text-decoration: underline;
+    }
+
+    .farewell-box {
+      background: rgba(0, 0, 0, 0.75);
+      padding: 25px 30px;
+      margin: 15px auto;
+      width: 80%;
+      max-width: 780px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      text-align: left;
+      line-height: 1.65;
+      box-sizing: border-box;
+    }
+    .farewell-box h2 {
+      text-align: center;
+      color: #FFD700;
+      margin-top: 0;
+      margin-bottom: 18px;
+    }
+    .farewell-box p {
+      margin: 0 0 14px 0;
+      color: #f0f0f0;
+    }
+    .farewell-sign {
+      text-align: center;
+      font-weight: bold;
+      color: #FFD700 !important;
+      margin-top: 20px !important;
+      margin-bottom: 0 !important;
+      font-size: 1.05rem;
+    }
+
+    .social {
+      background: rgba(0, 0, 0, 0.65);
+      padding: 15px 20px;
+      margin: 15px auto 20px auto;
+      width: 80%;
+      max-width: 780px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-sizing: border-box;
+    }
+    .social a {
+      font-size: 1rem;
+      color: #fff;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+    .social a i {
+      font-size: 1.3rem;
+      margin-right: 5px;
+    }
+    .fa-youtube { color: #FF0000; }
+    .fa-discord { color: #5865F2; }
+    .fa-facebook { color: #1877F2; }
+    a { color: #00ff00; text-decoration: none; font-weight: bold; }
+
+    @media (max-width: 600px) {
+      .farewell-banner, .farewell-box, .social {
+        width: 92%;
+        padding: 18px;
+      }
+    }
   </style>
 </head>
 <body>
-  <nav>
-    <a href="index.html">Atom</a> |
-    <a href="vip.html">Vip</a> |
-    <a href="servidor.html">Status</a> |
-    <a href="like.html">Likes</a>
-  </nav>
-
   <div class="logo-container">
     <!-- Logo: servir desde /img del repo -->
     <img src="img/Logo-Principal.png" alt="Atom-Craft Logo" class="logo" />
   </div>
 
   <div class="main-container">
-    <div class="server-info">
-      <h2>🌍 IP del servidor: <span id="ip-servidor" class="copy-ip">atomcraft.papu.host</span></h2>
+    <div class="farewell-banner">
+      <h2>⏳ Atom-Craft (2013 – 2026)</h2>
+      <p>Cierre definitivo: <span class="close-date">22 de diciembre de 2026</span></p>
+      <p>
+        🌍 Últimos días online — IP:
+        <span id="ip-servidor" class="copy-ip">atomcraft.papu.host</span>
+      </p>
       <p id="copy-message" style="display:none;color:#FFD700;font-size:14px;">¡Copiado al portapapeles!</p>
     </div>
 
-    <div class="welcome-box">
-      <h2>📜 <strong>Bienvenido/a al Servidor de Minecraft</strong></h2>
-      <p class="welcome-text">
-        🎮 <strong>Atom-Craft</strong> Un lugar donde la creatividad, la aventura y la comunidad se unen.<br>
-        🚀 Explora, construye y únete a eventos especiales mientras disfrutas con amigos.<br>
-        🏆 ¡Demuestra tus habilidades y conviértete en una leyenda del servidor!<br>
-        🛠️ Recuerda seguir las reglas y ayudar a mantener un ambiente amigable para todos.
+    <div class="farewell-box">
+      <h2>📜 El fin de una era</h2>
+      <p>Hola a todos,</p>
+      <p>
+        Escribo esto para avisarles que el próximo <strong>22 de diciembre de 2026</strong> el servidor cerrará sus puertas de forma definitiva.
       </p>
-      <p class="server-warning">⚠️ <span style="color:red;">Tener en cuenta que aún el servidor está en construcción</span></p>
+      <p>
+        Quiero ser totalmente transparente con ustedes sobre los motivos: por falta de tiempo terminé dejando el proyecto abandonado. Dejé de trabajar en actualizaciones y cosas nuevas, y mi propia inactividad hizo que el servidor perdiera vida y que, lógicamente, ustedes dejaran de entrar. Mantenerlo así ya no tiene sentido ni le hace justicia a lo que fue.
+      </p>
+      <p>
+        Más allá de este cierre, me quedo con todo lo que vivimos desde 2013. Fueron <strong>13 años</strong> llenos de construcciones, risas, eventos y gente increíble que pasó por aquí.
+      </p>
+      <p>
+        Gracias de corazón a todos los que jugaron, aportaron, moderaron o simplemente pasaron un buen rato en el servidor en algún momento de estos años. El servidor seguirá abierto hasta el 22 de diciembre por si quieren entrar una última vez a recorrer sus bases o sacar capturas de recuerdo.
+      </p>
+      <p class="farewell-sign">¡Gracias por todo y nos vemos en otros mundos!</p>
     </div>
 
     <div class="social">
       <h2>🌍 Redes Sociales</h2>
-      <p>Únete a nuestra comunidad:</p>
+      <p>Sigue en contacto con la comunidad:</p>
       <p>
         <a href="https://www.youtube.com" target="_blank"><i class="fab fa-youtube"></i> YouTube</a> |
         <a href="https://discord.com/invite/2H78NFnA73" target="_blank"><i class="fab fa-discord"></i> Discord</a> |
@@ -113,9 +223,9 @@
     }, 2000);
   });
   </script>
-  
+
   <!-- SCRIPT PARA COPIAR LA IP -->
   <script src="js/status.js"></script>
-  
+
 </body>
 </html>
